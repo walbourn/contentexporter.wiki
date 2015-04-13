@@ -1,3 +1,5 @@
 The **Samples Content Exporter** was shipped as a sample in the legacy DirectX SDK. It makes use of the [Autodesk FBX SDK](http://autodesk.com/fbx) to import an FBX file and then export the data as an SDKMESH. The SDKMESH format is a runtime geometry format supported by the DirectX Tool Kit and DXUT, and is used in the Windows 8 Store app sample [Marble Maze](https://code.msdn.microsoft.com/windowsapps/DirectX-Marble-Maze-Game-e4806345/).
 
 See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2012/04/25/samples-content-exporter-update.aspx)
+
+**Disclaimer: **.SDKMESH has been our long-time samples runtime geometry format since the retiring of the legacy .X file format. It has a number of limitations, and we don't recommend using it as a your production solution for meshes. It is, however, very useful for samples and itself serves as an example of such file containers. The documentation on the format can be found [here](https://directxmesh.codeplex.com/wikipage?title=SDKMesh).
