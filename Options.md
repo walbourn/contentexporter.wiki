@@ -81,4 +81,12 @@ count is less than 65,535 (defaults false).
 
 * **-animationrootnode [name]** Specifies the animation root node, used to trim away undesired track data from the final animation track set. By default, all animation tracks are included in the output file. If this parameter is set to the name of a specific node in the scene, only that node and its child hierarchy will be included in the animation track set. This option is useful for exporting animation tracks on a skeleton, while omitting track data from an animation rig that is parallel to the skeleton.  
 
+# XATG File Export Options
+These options are only valid when using the XATG output file format.
+
+* **-packmeshdata[+|-]*(* Packs vertex buffer and index buffer data into a separate PMEM (physical memory) file that is referenced by the XATG file (defaults to true). PMEM files allow the vertex and index data to be loaded much more quickly.  
+
+* **-useexistingbundle[+|-]** When bundling textures, this option uses an existing bundled texture file instead of re-creating the bundled texture file (defaults false). 
+
+* **-bundletextures[+|-]** Instead of outputting separate .dds texture files, this option combines all textures in the scene into a bundled .XPR file (defaults true). This option requires the Xbox 360 development kit to be installed in the default location.  
 
