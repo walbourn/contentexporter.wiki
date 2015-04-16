@@ -84,7 +84,7 @@ count is less than 65,535 (defaults false).
 # XATG File Export Options
 These options are only valid when using the XATG output file format.
 
-* **-packmeshdata[+|-]*(* Packs vertex buffer and index buffer data into a separate PMEM (physical memory) file that is referenced by the XATG file (defaults to true). PMEM files allow the vertex and index data to be loaded much more quickly.  
+* **-packmeshdata[+|-]** Packs vertex buffer and index buffer data into a separate PMEM (physical memory) file that is referenced by the XATG file (defaults to true). PMEM files allow the vertex and index data to be loaded much more quickly.  
 
 * **-useexistingbundle[+|-]** When bundling textures, this option uses an existing bundled texture file instead of re-creating the bundled texture file (defaults false). 
 
