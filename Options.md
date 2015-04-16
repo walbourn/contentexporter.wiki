@@ -54,3 +54,31 @@ count is less than 65,535 (defaults false).
 
 * **-uvatlastexturesize [ 64 - 4096 ]** Specifies the square texture size when generating the UV atlas (defaults to 1024). This parameter is used with the gutter size to control atlas creation.  
 
+# Subdivision Surfaces Options
+* **-convertmeshtosubd[+|-]** Treats all polygon meshes with the "smooth mesh" attribute as Catmull-Clark subdivision surfaces (defaults to false). This option converts the meshes into mixed triangle and quad surfaces, processes the surfaces through an adjacency computation algorithm, and the output data is provided in a special mesh layout designed for the [SubD11 sample](https://code.msdn.microsoft.com/Direct3D-Tessellation-70afba2c).
+
+# Materials Options
+* **-exportmaterials[+|-]** Exports all materials found in the scene (defaults true). 
+
+* **-defaultmaterialname [name]** Specifies the material name used by all materials in the output file (defaults to "Default").
+
+* **-texturecompression[+|-]** Uses texture compression when converting textures referenced by the scene (defaults true).
+  
+* **-forcetextureoverwrite[+|-]** Overwrites textures in the output path with freshly converted textures (defaults false).
+
+# Animation Options
+* **-exportanimations[+|-]** Exports all animations found in the scene (defaults true). Nodes animation data will not generate animation tracks.
+ 
+* **-optimizeanimations[+|-]** Performs animation key optimization on the captured animation data (defaults true). Animation optimization includes reducing constant tracks to a single key, and applying lossy compression based on the position and orientation quality settings
+
+* **-renameanimations[+|-]** Renames animation tracks to match the output file name (defaults true).
+
+* **-animsamplecount [ 1 - 10 ]** Specifies the number of sub-samples collected per animation frame (defaults to 1). For example, if this setting is 2, and the animation is authored at 30 Hz, the animation will be sampled at 60 Hz.
+
+* **-positioncurvequality [ 0 - 100 ]** Specifies the curve quality used during position curve optimization (defaults to 50). 100 is the highest quality, and 0 is the lowest quality.  
+
+* **-orientationcurvequality [ 0 - 100 ]** Specifies the curve quality used during orientation curve optimization (defaults to 50). 100 is the highest quality, and 0 is the lowest quality.  
+
+* **-animationrootnode [name]** Specifies the animation root node, used to trim away undesired track data from the final animation track set. By default, all animation tracks are included in the output file. If this parameter is set to the name of a specific node in the scene, only that node and its child hierarchy will be included in the animation track set. This option is useful for exporting animation tracks on a skeleton, while omitting track data from an animation rig that is parallel to the skeleton.  
+
+
