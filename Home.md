@@ -128,6 +128,8 @@ The exporter was originally designed as an internal support tool for samples dev
 
 * **-loglevel [1-10]** Shows progress messages during the export operation. Higher numbers show more messages (defaults to 1).
 
+For additional options, see [[Options|Options]]
+
 # File Formats: XATG and SDKMESH
 The content exporter can generate two different output file formats: XATG and SDKMESH. XATG was designed for use in Xbox 360 samples, and SDKMESH was designed for use in Direct3D 10 samples. While these two file formats are reasonably full featured, they do not necessarily demonstrate best practices for run-time formats for use in game development. Certain compromises have been made in each format to ease sample development, and these compromises may not make sense for a retail game title. 
 
