@@ -26,7 +26,7 @@
 
 * **-exportbinormals[+|-]** Exports binormal vectors for each mesh vertex (defaults true). If computevertextangents or exportnormals are FALSE, this option has no effect.  
 
-* **-compressednormaltype [ float3 | dec3n | ubyte4n | short4n | float16_4 ]** Specifies the compressed vertex element type used for mesh vertex normals, binormals, and tangents (defaults to dec3n).  
+* **-compressednormaltype [ float3 | dec3n | ubyte4n | short4n | float16_4 ]** Specifies the compressed vertex element type used for mesh vertex normals, binormals, and tangents (defaults to float16_4).  
 
 * **-exportnormals[+|-]** Exports normal vectors for each mesh vertex (defaults true).
 
