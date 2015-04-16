@@ -1,6 +1,6 @@
 # Target Platform Options
 
-* **-fileformat [ xatg | sdkmesh ]** Specifies the output file format (defaults to XATG). XATG is used by Xbox 360 samples, and SDKMESH is used by Windows samples.
+* **-fileformat [ xatg | sdkmesh ]** Specifies the output file format (defaults to SDKMESH). XATG is used by Xbox 360 samples, and SDKMESH is used by [DXUT11](http://go.microsoft.com/fwlink/?LinkId=320437) and [DirectX Tool Kit](http://go.microsoft.com/fwlink/?LinkId=248929).
 
 * **-endian [ ppc | intel ]** Specifies data endianness for vertex buffer and index buffer data (defaults to little-endian). PPC (big-endian) is used by Xbox 360, and Intel (little-endian) is used by Windows PCs & Xbox One.
 
@@ -63,6 +63,8 @@ count is less than 65,535 (defaults false).
 * **-defaultmaterialname [name]** Specifies the material name used by all materials in the output file (defaults to "Default").
 
 * **-texturecompression[+|-]** Uses texture compression when converting textures referenced by the scene (defaults true).
+
+* **-generatetexturemips[+|-]** When converting textures generate mipmaps (defaults true).
   
 * **-forcetextureoverwrite[+|-]** Overwrites textures in the output path with freshly converted textures (defaults false).
 
