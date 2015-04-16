@@ -88,5 +88,5 @@ These options are only valid when using the XATG output file format.
 
 * **-useexistingbundle[+|-]** When bundling textures, this option uses an existing bundled texture file instead of re-creating the bundled texture file (defaults false). 
 
-* **-bundletextures[+|-]** Instead of outputting separate .dds texture files, this option combines all textures in the scene into a bundled .XPR file (defaults true). This option requires the Xbox 360 development kit to be installed in the default location.  
+* **-bundletextures[+|-]** Instead of outputting separate .dds texture files, this option combines all textures in the scene into a bundled .XPR file (defaults true). This option requires the Xbox 360 Development Kit (XDK) to be installed in the default location.  
 
