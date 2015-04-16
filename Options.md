@@ -17,10 +17,12 @@
 
 * **-exportbindpose[+|-]** Sets the transform frames to the bind pose before exporting, if a bind pose is found (defaults true).
 
+* **-exportscale [1.0 to 1000000.0]** Sets an overall scale factor (defaults to 1.0).
+
 # Meshes Options
 * **-exportmeshes[+|-]** Exports all meshes found in the scene (defaults true).
 
-* **-compressvertexdata[+|-]** Compresses vertex component data, including normals, binormals, tangents, and texture coordinates (defaults true). Positions, colors, bone weights, and bone indices are never compressed.
+* **-compressvertexdata[+|-]** Compresses vertex component data, including normals, binormals, tangents, and texture coordinates (defaults false). Positions, colors, bone weights, and bone indices are never compressed.
 
 * **-computevertextangents[+|-]** Compute and export tangent and binormal vectors for each mesh vertex. Vertex tangent spaces are computed using the D3DXComputeTangentFrameEx API (defaults true).
 
@@ -67,6 +69,10 @@ count is less than 65,535 (defaults false).
 * **-generatetexturemips[+|-]** When converting textures generate mipmaps (defaults true).
   
 * **-forcetextureoverwrite[+|-]** Overwrites textures in the output path with freshly converted textures (defaults false).
+
+* **-defaultdiffusemap [name]** Sets the default diffuse map texture name (defaults to "default.DDS").
+
+* **-defaultnormalmap [name]** Sets the default diffuse map texture name (defaults to "default-normal.DDS").
 
 # Animation Options
 * **-exportanimations[+|-]** Exports all animations found in the scene (defaults true). Nodes animation data will not generate animation tracks.
