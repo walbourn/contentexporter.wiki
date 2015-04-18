@@ -74,7 +74,7 @@ count is less than 65,535 (defaults false).
 
 * **-defaultnormalmap [name]** Sets the default diffuse map texture name (defaults to "default-normal.DDS").
 
-* *-texturebgra** When converting textures and not using compression, controls use of BGRA vs. RGBA formats (defaults to RGBA).
+* **-texturebgra** When converting textures and not using compression, controls use of BGRA vs. RGBA formats (defaults to RGBA).
 
 # Animation Options
 * **-exportanimations[+|-]** Exports all animations found in the scene (defaults true). Nodes animation data will not generate animation tracks.
