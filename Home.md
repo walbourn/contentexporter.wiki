@@ -161,4 +161,5 @@ Light ranges are a bit less straightforward, since DCC packages like Maya have n
 
 # Notable Changes
 
-* This version no longer makes use of D3DX or any component of the legacy DirectX SDK. It no longer supports compressing normals to the "dec3n" format as there is no DXGI equivalent to that Direct3D 9 format.
+* This version no longer makes use of D3DX or any component of the legacy DirectX SDK.
+* It no longer supports compressing normals to the "dec3n" format as there is no DXGI equivalent to that Direct3D 9 format.
