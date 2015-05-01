@@ -24,11 +24,13 @@
 
 * **-compressvertexdata[+|-]** Compresses vertex component data, including normals, binormals, tangents, and texture coordinates (defaults false). Positions, colors, bone weights, and bone indices are never compressed.
 
-* **-computevertextangents[+|-]** Compute and export tangent and binormal vectors for each mesh vertex. Vertex tangent spaces are computed using the D3DXComputeTangentFrameEx API (defaults true).
+* **-computevertextangents[+|-]** Compute and export tangent and binormal vectors for each mesh vertex. Vertex tangent spaces are computed using [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981) library (defaults true).
+
+* **-tangentsindex [ 0 - 7 ]** Sets which texture coordinate set to use when computing tangent spaces (defaults to 0).
 
 * **-exportbinormals[+|-]** Exports binormal vectors for each mesh vertex (defaults true). If computevertextangents or exportnormals are FALSE, this option has no effect.  
 
-* **-compressednormaltype [ float3 | dec3n | ubyte4n | short4n | float16_4 ]** Specifies the compressed vertex element type used for mesh vertex normals, binormals, and tangents (defaults to float16_4).  
+* **-compressednormaltype [ float3 | ubyte4n | short4n | float16_4 ]** Specifies the compressed vertex element type used for mesh vertex normals, binormals, and tangents (defaults to float16_4).
 
 * **-exportnormals[+|-]** Exports normal vectors for each mesh vertex (defaults true).
 
@@ -43,14 +45,16 @@ count is less than 65,535 (defaults false).
 
 * **-fliptriangles[+|-]** Flips the triangle winding from that specified by the input mesh topology (defaults true). Useful for exporting a model created in LH/RH but is being rendered RH/LH.
 
-* **-invertvtexcoord[+|-]** Inverts the V texture coordinates ( computes 1 - V ) in all texture coordinate data (defaults true). Useful for exporting a model created in LH/RH but is being rendered RH/LH.
-
 * **applyglobaltrans[+|-]** Applies the global transformation to vertices on export (defaults to false). This option is not used if *-exportanimations+* is set.
+
+* **-invertvtexcoord[+|-]** Inverts the V texture coordinates ( computes 1 - V ) in all texture coordinate data (defaults true). Useful for exporting a model created in LH/RH but is being rendered RH/LH.
 
 * **-meshnamedecoration [name]** Appends the given string as a prefix to the name of each mesh.  
 
+* **-gadjacency[+|-]** Use geometric rather than topographic adjacency (defaults to false which is topographic).
+
 # UV Atlas Generation Options
-* **-generateuvatlas [ -1 - 7 ]** Generates a UV atlas for each mesh, and stores the atlas in the specified texture coordinate index. If the specified texture coordinate set is not present in the input mesh, a new set is created. If this value is -1, this feature is disabled (defaults to disabled). The exporter uses the D3DXUVAtlasCreate API to generate the atlas data.  
+* **-generateuvatlas [ -1 - 7 ]** Generates a UV atlas for each mesh, and stores the atlas in the specified texture coordinate index. If the specified texture coordinate set is not present in the input mesh, a new set is created. If this value is -1, this feature is disabled (defaults to disabled). The exporter uses the [UVAtlas](http://go.microsoft.com/fwlink/?LinkID=512686) library to generate the atlas data.  
 
 * **-uvatlasstretch [ 0.0 - 1.0 ]** Specifies the maximum stretch factor when generating the UV atlas (defaults to 0.75).
   
@@ -62,7 +66,7 @@ count is less than 65,535 (defaults false).
 * **-convertmeshtosubd[+|-]** Treats all polygon meshes with the "smooth mesh" attribute as Catmull-Clark subdivision surfaces (defaults to false). This option converts the meshes into mixed triangle and quad surfaces, processes the surfaces through an adjacency computation algorithm, and the output data is provided in a special mesh layout designed for the [SubD11 sample](https://code.msdn.microsoft.com/Direct3D-Tessellation-70afba2c).
 
 # Materials Options
-* **-exportmaterials[+|-]** Exports all materials found in the scene (defaults true). 
+* **-exportmaterials[+|-]** Exports all materials found in the scene (defaults true). Uses the [DirectXTex](http://go.microsoft.com/fwlink/?LinkId=248926) library for any texture processing. 
 
 * **-defaultmaterialname [name]** Specifies the material name used by all materials in the output file (defaults to "Default").
 
