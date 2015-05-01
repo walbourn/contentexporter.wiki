@@ -9,7 +9,7 @@ See [this blog post](http://blogs.msdn.com/b/chuckw/archive/2012/04/25/samples-c
 The exporter implements a broad set of features designed for game-related content export tasks, including the following:
 * Parses FBX and other file formats supported by the Autodesk FBX SDK.
 * Parses and exports full scene data, including transform frames (nodes), lights, and cameras.
-* Exports rigid and skinned meshes, complete with subset information, several vertex compression options, multiple UV channels, and texture tangent space creation using D3DX9.
+* Exports rigid and skinned meshes, complete with subset information, several vertex compression options, multiple UV channels, and texture tangent space creation.
 * Parses common material information (diffuse, normal map, and specular textures) extracted from all types of materials, regardless of their construction.
 * Provides a sampling-based, adjustable precision animation track converter that stores linear keyframes with quaternions for orientation.
 * Provides a texture map conversion and compression, including optional texture bundling for Xbox 360.
@@ -34,7 +34,7 @@ The exporter was originally designed as an internal support tool for samples dev
 > -bundletextures+
 > -useexistingbundle+
 > -compressvertexdata+
-> -compressednormaltype dec3n
+> -compressednormaltype float16_4
 > -fileformat xatg
 
 * **-windowsd3d9** Sets a group of options for a Windows Direct3D 9 target. This macro option is equivalent to the following options:
@@ -42,7 +42,7 @@ The exporter was originally designed as an internal support tool for samples dev
 > -bundletextures-
 > -useexistingbundle-
 > -compressvertexdata-
-> -compressednormaltype dec3n
+> -compressednormaltype float16_4
 > -fileformat sdkmesh
 
 * **-windowsd3d10** Sets a group of options for a Windows Direct3D 10 target. This macro option is equivalent to the following options:
@@ -50,7 +50,7 @@ The exporter was originally designed as an internal support tool for samples dev
 > -bundletextures-
 > -useexistingbundle-
 > -compressvertexdata-
-> -compressednormaltype float164
+> -compressednormaltype float16_4
 > -fileformat sdkmesh
  
 * **-windowsd3d11** Sets a group of options for a Windows Direct3D 11 target. This macro option is equivalent to the following options:
@@ -58,7 +58,7 @@ The exporter was originally designed as an internal support tool for samples dev
 > -bundletextures-
 > -useexistingbundle-
 > -compressvertexdata-
-> -compressednormaltype float164
+> -compressednormaltype float16_4
 > -fileformat sdkmesh
 
 * **-collisionmesh** Sets a group of content filtering options to export collision meshes. Collision meshes consist of a 32-bit index buffer and vertex positions only. This macro option is equivalent to the following options:
@@ -146,7 +146,7 @@ SDKMESH does not place any restrictions on texture file locations. In practice, 
 # Material and Texture Conversion
 The content exporter is able to parse many types of materials and extract common material properties, including diffuse textures, normal map textures, specular map textures, and transparency. Material nodes are recursively parsed in search of these material properties. If more than one texture of a particular type is found, the second through final textures are labeled with a number, such as "DiffuseTexture2". Note that the SDKMESH file format only supports one texture of each type. 
 
-The content exporter automatically copies and converts source textures from their source locations to a location in the output path. The D3DXCreateTextureFromFile API is used to load textures, so the exporter supports all of the input file formats supported by that API, including BMP, TGA, JPG, PNG, and more. The input scene data usually specifies an absolute path for the texture files, and the exporter starts by looking in that location for each texture file. If a texture is not found in its source location, or the source location is unavailable, the exporter looks for a texture with the same filename in the same location as the source scene file. If the texture is not found in that location, the exporter gives up on converting that texture and shows a warning. 
+The content exporter automatically copies and converts source textures from their source locations to a location in the output path. DirectXTex is used to load textures, so the exporter supports all of the input file formats supported by that API, including BMP, TGA, JPG, PNG, and more. The input scene data usually specifies an absolute path for the texture files, and the exporter starts by looking in that location for each texture file. If a texture is not found in its source location, or the source location is unavailable, the exporter looks for a texture with the same filename in the same location as the source scene file. If the texture is not found in that location, the exporter gives up on converting that texture and shows a warning. 
 
 # Bounding Volumes and Light Range Values
 The content exporter generates bounding volumes for models, and computes ranges for point lights and spot lights. Model bounding volumes are generated by computing three bounds types (axis aligned box, oriented box, and sphere) for the mesh within a model, and choosing the bound with the smallest volume. The bounds are exported as part of the scene file, and are specified in object-relative coordinates. 
@@ -159,3 +159,6 @@ Light ranges are a bit less straightforward, since DCC packages like Maya have n
     Quadratic      2 * Sqrt( Intensity )
     Cubic/Other    20 (fixed value)
 
+# Notable Changes
+
+* This version no longer makes use of D3DX or any component of the legacy DirectX SDK. It no longer supports compressing normals to the "dec3n" format as there is no DXGI equivalent to that Direct3D 9 format.
