@@ -51,7 +51,17 @@ count is less than 65,535 (defaults false).
 
 * **-meshnamedecoration [name]** Appends the given string as a prefix to the name of each mesh.  
 
+# Mesh Optimization Options
+
 * **-gadjacency[+|-]** Use geometric rather than topographic adjacency (defaults to false which is topographic).
+
+* **-optimizemeshes[+|-]** Performs vertex cache optimization on meshes which reorders the index buffer for the pre-transform vertex cache, and reorders the vertex buffer for the post-transform vertex cache (defaults to false).
+
+* **-vcache [0-64]** Sets the vertex cache size for optimizemeshes. Default is 12 which is considered device independent. If set to 0, performs a strip order optimization without simulating the vertex cache.
+
+* **-restart [0-64]** Sets the restart length for optimizemeshes. Default is 7 which is considered device independent.
+
+* **-cleanmeshes[+|-]** Cleans up the mesh (defaults to true if using optimizemeshes, otherwise false).
 
 # UV Atlas Generation Options
 * **-generateuvatlas [ -1 - 7 ]** Generates a UV atlas for each mesh, and stores the atlas in the specified texture coordinate index. If the specified texture coordinate set is not present in the input mesh, a new set is created. If this value is -1, this feature is disabled (defaults to disabled). The exporter uses the [UVAtlas](http://go.microsoft.com/fwlink/?LinkID=512686) library to generate the atlas data.  
