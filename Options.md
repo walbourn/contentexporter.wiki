@@ -34,6 +34,8 @@
 
 * **-exportnormals[+|-]** Exports normal vectors for each mesh vertex (defaults true).
 
+* **-exportcolors[+|-]** Export vertex colors (if present) (defaults true).
+
 * **-force32bitindices[+|-]** Forces index buffers to always use 32-bit indices, even if the vertex 
 count is less than 65,535 (defaults false). 
 
