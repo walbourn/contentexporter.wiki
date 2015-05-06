@@ -23,6 +23,8 @@ The exporter was originally designed as an internal support tool for samples dev
 
 Remember to set the ``FBX_SDK`` environment variable to the location of the Autodesk FBX SDK installed on your system (such as ``C:\Program Files\Autodesk\FBX\FbxSdk\2016.0``) before launching Visual Studio. You are free to use either the DLL or static library version of the Autodesk FBX SDK, but would recommend using the DLL version which keeps the content exporter tool itself to around 1 MB instead of being nearly 7 MB.
 
+Visual Studio 2010 users must install the [standalone Windows 8.1 SDK](http://go.microsoft.com/fwlink/?LinkID=323507) as well.
+
 # Example Usage
 
 Open a [Command Prompt](http://windows.microsoft.com/en-us/windows/command-prompt-faq), and change to the directory containing ``ContentExporter.exe`` (i.e. ``...\ContentExporter\ImportFBX\Release_2013`` if you use VS 2013 to build it).
