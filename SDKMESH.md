@@ -7,6 +7,8 @@ The file consists of multiple fixed sized structures that contain offsets to any
 # File Layout
 The mesh file format is laid out as follows: 
 
+![SDKMESH File Layout](https://github.com/walbourn/contentexporter/wiki/sdkmesh.png)
+
 The SDK mesh format contains two main sections of data: Static Data, Buffer Data.
 
 ## Static Data
@@ -39,3 +41,4 @@ The remaining information in the file is the vertex and index data. In the mesh 
 # Supplemental Animation File Format
 In addition to the SDK mesh format, some samples will also use a supplemental animation file format to load animation data. The layout of this format is simply a header followed by a list of frame references that should match up with the frames in the mesh file. Each frame reference contains an offset to a list of keyframes. For the purposes of the samples, all frame references have the same number of keyframes. 
 
+![SDKMESH ANIM File Layout](https://github.com/walbourn/contentexporter/wiki/sdkmesh_anim.png)
