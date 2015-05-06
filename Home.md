@@ -19,6 +19,18 @@ The exporter implements a broad set of features designed for game-related conten
 
 The exporter was originally designed as an internal support tool for samples development, but the decision was made to release the source code in hopes that title developers would find it useful.
 
+# Building
+
+Remember to set the ``FBX_SDK`` environment variable to the location of the Autodesk FBX SDK installed on your system (such as ``C:\Program Files\Autodesk\FBX\FbxSdk\2016.0``) before launching Visual Studio. You are free to use either the DLL or static library version of the Autodesk FBX SDK, but would recommend using the DLL version which keeps the content exporter tool itself to around 1 MB instead of being nearly 7 MB.
+
+# Example Usage
+
+Open a [Command Prompt](http://windows.microsoft.com/en-us/windows/command-prompt-faq), and change to the directory containing ``ContentExporter.exe`` (i.e. ``...\ContentExporter\ImportFBX\Release_2013`` if you use VS 2013 to build it).
+
+    contentexporter <path-to-your-scene-files>\test.fbx
+
+This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output file in the same directory, along with .dds files for any materials referenced.
+
 # Options
 
 * **-help, -?** Shows the exporter usage help and command line options.  
