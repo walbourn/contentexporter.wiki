@@ -71,6 +71,7 @@ The exporter was originally designed as an internal support tool for samples dev
 > -compressvertexdata-
 > -computevertextangents-
 > -exportnormals-
+> -exportcolors-
 > -exportbinormals-
 > -exportboneweights-
 > -force32bitindices+
@@ -89,6 +90,7 @@ The exporter was originally designed as an internal support tool for samples dev
 > -compressvertexdata-
 > -computevertextangents-
 > -exportnormals-
+> -exportcolors-
 > -exportbinormals-
 > -exportboneweights-
 > -force32bitindices-
