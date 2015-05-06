@@ -35,7 +35,7 @@ For the SDK samples, it was best to lay out the data in the following order.
 * Influence index data: pointed to by the Mesh structures
 
 ##Buffer Data
-The remaining information in the file is the vertex and index data. In the mesh class in DXUt, this buffer data is
+The remaining information in the file is the vertex and index data. In the mesh class in [DXUT](http://go.microsoft.com/fwlink/?LinkId=320437), this buffer data is
  loaded into memory and consumed by the vertex and index buffer creation calls before being discarded. 
 
 # Supplemental Animation File Format
