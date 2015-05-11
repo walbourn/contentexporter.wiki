@@ -47,9 +47,11 @@ count is less than 65,535 (defaults false).
 
 * **-fliptriangles[+|-]** Flips the triangle winding from that specified by the input mesh topology (defaults true). Useful for exporting a model created in LH/RH but is being rendered RH/LH.
 
-* **applyglobaltrans[+|-]** Applies the global transformation to vertices on export (defaults to false). This option is not used if *-exportanimations+* is set.
-
 * **-invertvtexcoord[+|-]** Inverts the V texture coordinates ( computes 1 - V ) in all texture coordinate data (defaults true). Useful for exporting a model created in LH/RH but is being rendered RH/LH.
+
+> The default of these two settings assume you are using left-handed view coordinates to render your SDKMESH meshes. If you want to use right-handed view coordinates, then use `-fliptriangles-` and `-invertvtexcoord-`
+
+* **applyglobaltrans[+|-]** Applies the global transformation to vertices on export (defaults to false). This option is not used if *-exportanimations+* is set.
 
 * **-meshnamedecoration [name]** Appends the given string as a prefix to the name of each mesh.  
 
