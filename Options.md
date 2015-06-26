@@ -94,7 +94,7 @@ count is less than 65,535 (defaults false).
 
 * **-useemissivetexture[+|-]** If there is no specular texture map, will fill in with the emissive texture map name, if any (defaults to true).
 
-* **-defaultdiffusemap [name]** Sets the default diffuse map texture name (defaults to ``default.DDS``).
+* **-defaultdiffusemap [name]** Sets the default diffuse map texture name (defaults to blank).
 
 * **-defaultnormalmap [name]** Sets the default normal map texture name (defaults to blank).
 
