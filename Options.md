@@ -92,9 +92,13 @@ count is less than 65,535 (defaults false).
   
 * **-forcetextureoverwrite[+|-]** Overwrites textures in the output path with freshly converted textures (defaults false).
 
-* **-defaultdiffusemap [name]** Sets the default diffuse map texture name (defaults to "default.DDS").
+* **-useemissivetexture[+|-]** If there is no specular texture map, will fill in with the emissive texture map name, if any (defaults to true).
 
-* **-defaultnormalmap [name]** Sets the default diffuse map texture name (defaults to "default-normal.DDS").
+* **-defaultdiffusemap [name]** Sets the default diffuse map texture name (defaults to ``default.DDS``).
+
+* **-defaultnormalmap [name]** Sets the default normal map texture name (defaults to blank).
+
+* **-defaultspecmap [name]** Sets the default specular map texture name (defaults to blank).
 
 # Animation Options
 * **-exportanimations[+|-]** Exports all animations found in the scene (defaults true). Nodes animation data will not generate animation tracks.
