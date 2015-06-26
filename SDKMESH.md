@@ -4,6 +4,8 @@ The SDK mesh format used in the samples is a binary format created for the sole 
 
 The file consists of multiple fixed sized structures that contain offsets to any variable sized data that may be associated with the structure. For example, the main file header contains a count for the number of materials stored in the file as well as an offset from the beginning of the file to the first material. 
 
+See the [sdkmesh.h](https://github.com/walbourn/contentexporter/blob/master/sdkmeshfilewriter/sdkmesh.h) header for C code to match the SDKMESH file format.
+
 # File Layout
 The mesh file format is laid out as follows: 
 
@@ -34,9 +36,17 @@ For the SDK samples, it was best to lay out the data in the following order.
 * Subset index data: pointed to by the Mesh structures 
 * Influence index data: pointed to by the Mesh structures
 
-##Buffer Data
+## Buffer Data
 The remaining information in the file is the vertex and index data. In the mesh class in [DXUT](http://go.microsoft.com/fwlink/?LinkId=320437), this buffer data is
  loaded into memory and consumed by the vertex and index buffer creation calls before being discarded. 
+
+# Format Notes
+
+* The format was originally created for Direct3D 9, so some things it encodes are not supported on DirectX 10+. Specifically ``PT_QUAD_PATCH_LIST`` and ``PT_TRIANGLE_PATCH_LIST``.
+
+* The ``SDKMESH_MATERIAL`` only has room for encoding three textures: DiffuseTexture, NormalTexture, SpecularTexture. Some usage of the format reuses these for other kinds of textures. For example, the content exporter with the **-useemissivetexture** option enabled will encode EmissiveMapTexture FBX material properties (i.e. lightmaps) in the SpecularTexture slot.
+
+* Since the 
 
 # Supplemental Animation File Format
 In addition to the SDK mesh format, some samples will also use a supplemental animation file format to load animation data. The layout of this format is simply a header followed by a list of frame references that should match up with the frames in the mesh file. Each frame reference contains an offset to a list of keyframes. For the purposes of the samples, all frame references have the same number of keyframes. 
