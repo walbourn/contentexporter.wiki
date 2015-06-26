@@ -92,7 +92,7 @@ count is less than 65,535 (defaults false).
   
 * **-forcetextureoverwrite[+|-]** Overwrites textures in the output path with freshly converted textures (defaults false).
 
-* **-useemissivetexture[+|-]** If there is no specular texture map, will fill in with the emissive texture map name, if any (defaults to true).
+* **-useemissivetexture[+|-]** If there is no SpecularMapTexture property on an FBX material, the exporter will fill in with the EmissiveMapTexture name, if any (defaults to true).
 
 * **-defaultdiffusemap [name]** Sets the default diffuse map texture name (defaults to blank).
 
