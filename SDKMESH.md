@@ -46,8 +46,6 @@ The remaining information in the file is the vertex and index data. In the mesh 
 
 * The ``SDKMESH_MATERIAL`` only has room for encoding three textures: DiffuseTexture, NormalTexture, SpecularTexture. Some usage of the format reuses these for other kinds of textures. For example, the content exporter with the **-useemissivetexture** option enabled will encode EmissiveMapTexture FBX material properties (i.e. lightmaps) in the SpecularTexture slot.
 
-* Since the 
-
 # Supplemental Animation File Format
 In addition to the SDK mesh format, some samples will also use a supplemental animation file format to load animation data. The layout of this format is simply a header followed by a list of frame references that should match up with the frames in the mesh file. Each frame reference contains an offset to a list of keyframes. For the purposes of the samples, all frame references have the same number of keyframes. 
 
