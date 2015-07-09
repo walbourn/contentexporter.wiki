@@ -190,6 +190,6 @@ Light ranges are a bit less straightforward, since DCC packages like Maya have n
 
 # Notable Changes
 
-* This version no longer makes use of D3DX or any component of the legacy DirectX SDK.
+* This version no longer makes use of D3DX9 DLL or any component of the [legacy DirectX SDK](https://msdn.microsoft.com/en-us/library/windows/desktop/ee663275.aspx). It requires the Windows 8.0 SDK or later instead.
 * It no longer supports compressing normals to the "dec3n" format as there is no DXGI equivalent to that Direct3D 9 format.
 * This version supports new features such as vertex cache optimization
