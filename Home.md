@@ -31,7 +31,7 @@ Open a [Command Prompt](http://windows.microsoft.com/en-us/windows/command-promp
 
     contentexporter <path-to-your-scene-files>\test.fbx
 
-This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output file in the same directory, along with .dds files for any materials referenced.
+This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output file in the same directory, along with ``.dds`` files for any materials referenced.
 
 # Options
 
