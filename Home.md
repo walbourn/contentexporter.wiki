@@ -39,10 +39,10 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 
 * **-outputpath path** Sets the output path for the exporter. If this option is not specified, the output path is the path of each input file. XATG files will appear in scenes\ and textures\ subdirectories of the output path.
 
-* **-verbose** Shows more detailed output during export. Equivalent to -loglevel 4.
+* **-verbose** Shows more detailed output during export. Equivalent to ``-loglevel 4``.
 
-* **-xatg** Uses the XATG file format, equivalent to -fileformat xatg.  
-* **-sdkmesh** Uses the SDKMESH file format, equivalent to -fileformat sdkmesh.  
+* **-xatg** Uses the XATG file format, equivalent to ``-fileformat xatg``.  
+* **-sdkmesh** Uses the SDKMESH file format, equivalent to ``-fileformat sdkmesh``.  
 
 * **-xbox360** Sets a group of options for an Xbox 360 target. This macro option is equivalent to the following options:
 > -endian ppc
