@@ -4,7 +4,7 @@ The **Samples Content Exporter** was shipped as a sample in the legacy DirectX S
 
 See [Samples Content Exporter (May 2015)](http://blogs.msdn.com/b/chuckw/archive/2015/05/06/samples-content-exporter.aspx), [Samples Content Exporter Update (April 2012)](http://blogs.msdn.com/b/chuckw/archive/2012/04/25/samples-content-exporter-update.aspx), and [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981).
 
-**Disclaimer:** .SDKMESH is a long-time samples runtime geometry format for Microsoft since the retiring of the legacy .X file format. It has a number of limitations, and we don't recommend using it as a your production solution for meshes. It is, however, very useful for samples and itself serves as an example of such file containers. The documentation on the format can be found [[here|SDKMESH]]
+**Disclaimer:** ``.SDKMESH`` is a long-time samples runtime geometry format for Microsoft since the retiring of the legacy ``.X`` file format. It has a number of limitations, and we don't recommend using it as a your production solution for meshes. It is, however, very useful for samples and itself serves as an example of such file containers. The documentation on the format can be found [[here|SDKMESH]]
 
 # Overview
 
