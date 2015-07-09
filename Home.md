@@ -122,6 +122,17 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -exportframes+
 > -exportmaterials+
 
+* **-lightmaps** Sets a group of content filtering options to export light-mapped meshes. No animations, normal, tangents, or binormals are exported. This macro option is equivalent to the following options:
+> -exportanimations-
+> -exportmeshes+
+> -exportmaterials+
+> -computevertextangents-
+> -exportnormals-
+> -exportbinormals-
+> -maxuvsetcount 2
+> -materialcolors-
+> -useemissivetexture+
+
 * **-subd11** Sets a group of content filtering options to export content for the SubD11 sample. This macro option is equivalent to the following options:
 > -windowsd3d11
 > -compressvertexdata-
