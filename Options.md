@@ -84,6 +84,8 @@ count is less than 65,535 (defaults false).
 
 * **-defaultmaterialname [name]** Specifies the material name used by all materials in the output file (defaults to "Default").
 
+* **-materialcolors[+|-]** Exports material lambert diffuse, ambient, and emissive colors as well as phong specular color and power settings (defaults true).
+
 * **-texturecompression[+|-]** Uses texture compression when converting textures referenced by the scene (defaults true).
 
 * **-texturebgra[+|-]** When converting textures and not using compression, controls use of BGRA vs. RGBA formats (defaults to RGBA).
