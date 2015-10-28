@@ -45,11 +45,13 @@ count is less than 65,535 (defaults false).
 
 * **-forceboneweights[+|-]** Always exports bone weights and bone indices for each mesh vertex (defaults false). If an input mesh does not contain skinning data, a default weighting of 100% bone 0 will be generated for each vertex.  
 
-* **-fliptriangles[+|-]** Flips the triangle winding from that specified by the input mesh topology (defaults true). Useful for exporting a model created in LH/RH but is being rendered RH/LH.
+* **-fliptriangles[+|-]** Flips the triangle winding from that specified by the input mesh topology (defaults true).
 
-* **-invertvtexcoord[+|-]** Inverts the V texture coordinates ( computes 1 - V ) in all texture coordinate data (defaults true). Useful for exporting a model created in LH/RH but is being rendered RH/LH.
+* **-invertvtexcoord[+|-]** Inverts the V texture coordinates ( computes 1 - V ) in all texture coordinate data (defaults true). Useful
 
-> The default of these two settings assume you are using left-handed view coordinates to render your SDKMESH meshes. If you want to use right-handed view coordinates, then use `-fliptriangles-` and `-invertvtexcoord-`
+* **-flipz[+|-]** Flips the z coordinate of positions and normal. This is used to translate between RH and LH coordinates.
+
+> The default of these three settings assume you are using left-handed view coordinates to render your SDKMESH meshes with CCW back face culling (``D3D11_CULL_BACK``).
 
 * **applyglobaltrans[+|-]** Applies the global transformation to vertices on export (defaults to false). This option is not used if *-exportanimations+* is set.
 
