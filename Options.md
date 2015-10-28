@@ -47,7 +47,7 @@ count is less than 65,535 (defaults false).
 
 * **-fliptriangles[+|-]** Flips the triangle winding from that specified by the input mesh topology (defaults true).
 
-* **-invertvtexcoord[+|-]** Inverts the V texture coordinates ( computes 1 - V ) in all texture coordinate data (defaults true). Useful
+* **-invertvtexcoord[+|-]** Inverts the V texture coordinates ( computes 1 - V ) in all texture coordinate data (defaults true).
 
 * **-flipz[+|-]** Flips the z coordinate of positions and normal. This is used to translate between RH and LH coordinates.
 
