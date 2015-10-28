@@ -49,9 +49,11 @@ count is less than 65,535 (defaults false).
 
 * **-invertvtexcoord[+|-]** Inverts the V texture coordinates ( computes 1 - V ) in all texture coordinate data (defaults true).
 
-* **-flipz[+|-]** Flips the z coordinate of positions and normal. This is used to translate between RH and LH coordinates.
+> The default of these two settings assumes you are using clockwise (CW) face winding (i.e. you are backface culling counterclockwise (CCW) faces using ``D3D11_RASTERIZER_DESC.CullMode`` set to ``D3D11_CULL_BACK`` and``FrontCounterClockwise`` set to FALSE).
 
-> The default of these three settings assume you are using left-handed view coordinates to render your SDKMESH meshes with CCW back face culling (``D3D11_CULL_BACK``).
+* **-flipz[+|-]** Flips the z coordinate of positions and normal.
+
+> The default of this setting assume you are using left-handed view coordinates.
 
 * **applyglobaltrans[+|-]** Applies the global transformation to vertices on export (defaults to false). This option is not used if *-exportanimations+* is set.
 
