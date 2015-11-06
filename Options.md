@@ -96,7 +96,7 @@ count is less than 65,535 (defaults false).
 
 * **-generatetexturemips[+|-]** When converting textures generate mipmaps (defaults true).
   
-* **-forcetextureoverwrite[+|-]** Overwrites textures in the output path with freshly converted textures (defaults false).
+* **-forcetextureoverwrite[+|-]** Overwrites textures in the output path with freshly converted textures (defaults true).
 
 * **-useemissivetexture[+|-]** If there is no SpecularMapTexture property on an FBX material, the exporter will fill in with the EmissiveMapTexture name, if any (defaults to true).
 
