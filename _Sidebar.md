@@ -17,3 +17,5 @@
 [DirectXTex](https://github.com/Microsoft/DirectXTex)
 
 [UVAtlas](https://github.com/Microsoft/UVAtlas)
+
+[DirectXTKModelViewer](https://github.com/walbourn/directxtkmodelviewer)
