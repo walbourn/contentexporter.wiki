@@ -24,7 +24,7 @@
 
 * **-compressvertexdata[+|-]** Compresses vertex component data, including normals, binormals, tangents, and texture coordinates (defaults false). Positions, colors, bone weights, and bone indices are never compressed.
 
-* **-computevertextangents[+|-]** Compute and export tangent and binormal vectors for each mesh vertex. Vertex tangent spaces are computed using [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981) library (defaults true).
+* **-computevertextangents[+|-]** Compute and export tangent and binormal vectors for each mesh vertex. Vertex tangent spaces are computed using [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981) library (defaults false).
 
 * **-tangentsindex [ 0 - 7 ]** Sets which texture coordinate set to use when computing tangent spaces (defaults to 0).
 
