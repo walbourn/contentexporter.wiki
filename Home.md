@@ -131,6 +131,17 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -materialcolors-
 > -useemissivetexture+
 
+* **-normalmaps** Sets a group of content filtering options to export normal-mapped meshes. Includes tangents. No animations, normal, or binormals are exported. This macro option is equivalent to the following options:
+> -exportanimations-
+> -exportmeshes+
+> -exportmaterials+
+> -computevertextangent+
+> -exportnormals+
+> -exportbinormals-
+> -maxuvsetcount 1
+> -materialcolors+
+> -useemissivetexture-
+
 * **-subd11** Sets a group of content filtering options to export content for the SubD11 sample. This macro option is equivalent to the following options:
 > -windowsd3d11
 > -compressvertexdata-
