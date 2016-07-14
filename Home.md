@@ -131,7 +131,7 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -materialcolors-
 > -useemissivetexture+
 
-* **-normalmaps** Sets a group of content filtering options to export normal-mapped meshes. Includes tangents. No animations, normal, or binormals are exported. This macro option is equivalent to the following options:
+* **-normalmaps** Sets a group of content filtering options to export normal-mapped meshes. Includes normals and tangents. No animations or binormals are exported. This macro option is equivalent to the following options:
 > -exportanimations-
 > -exportmeshes+
 > -exportmaterials+
