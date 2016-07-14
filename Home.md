@@ -135,7 +135,7 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -exportanimations-
 > -exportmeshes+
 > -exportmaterials+
-> -computevertextangent+
+> -computevertextangents+
 > -exportnormals+
 > -exportbinormals-
 > -maxuvsetcount 1
