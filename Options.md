@@ -51,7 +51,7 @@ count is less than 65,535 (defaults false).
 
 > The default of these two settings assumes you are using clockwise (CW) face winding (i.e. you are backface culling counterclockwise (CCW) faces using ``D3D11_RASTERIZER_DESC.CullMode`` set to ``D3D11_CULL_BACK`` and``FrontCounterClockwise`` set to FALSE).
 
-* **-flipz[+|-]** Flips the z coordinate of positions and normal.
+* **-flipz[+|-]** Flips the z coordinate of positions and normal (defaults true).
 
 > The default of this setting assume you are using left-handed view coordinates.
 
