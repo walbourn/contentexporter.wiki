@@ -49,9 +49,11 @@ count is less than 65,535 (defaults false).
 
 * **-fliptriangles[+|-]** Flips the triangle winding from that specified by the input mesh topology (defaults true).
 
+> The default of this settings assumes you are using clockwise (CW) face winding (i.e. you are backface culling counterclockwise (CCW) faces using ``D3D11_RASTERIZER_DESC.CullMode`` set to ``D3D11_CULL_BACK`` and``FrontCounterClockwise`` set to FALSE).
+
 * **-invertvtexcoord[+|-]** Inverts the V texture coordinates ( computes 1 - V ) in all texture coordinate data (defaults true).
 
-> The default of these two settings assumes you are using clockwise (CW) face winding (i.e. you are backface culling counterclockwise (CCW) faces using ``D3D11_RASTERIZER_DESC.CullMode`` set to ``D3D11_CULL_BACK`` and``FrontCounterClockwise`` set to FALSE).
+> The default of this setting assumes the pixel origin is in the upper-right (Diret3D) rather than lower-right (OpenGL).
 
 * **-flipz[+|-]** Flips the z coordinate of positions and normal (defaults true).
 
