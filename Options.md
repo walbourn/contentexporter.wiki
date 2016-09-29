@@ -32,7 +32,7 @@
 
 * **-exportbinormals[+|-]** Exports binormal vectors for each mesh vertex (defaults true). If computevertextangents or exportnormals are FALSE, this option has no effect.  
 
-* **-compressednormaltype [ float3 | ubyte4n | short4n | float16_4 | r11g11b10]** Specifies the compressed vertex element type used for mesh vertex normals, binormals, and tangents (defaults to float16_4).
+* **-compressednormaltype [ float3 | ubyte4n | short4n | float16_4 | r11g11b10 ]** Specifies the compressed vertex element type used for mesh vertex normals, binormals, and tangents (defaults to float16_4).
 
 > Note that use of ``ubyte4n`` or ``r11g11b10`` requires a scale and bias (``*2 - 1``) in the vertex shader for the normal, tangent, and/or binormal.
 
@@ -40,7 +40,7 @@
 
 * **-exportcolors[+|-]** Export vertex colors (if present) (defaults true).
 
-* **-vertexcolortype [ bgra | rgba | float4 | float16_4 | rgba_10 | r11g11b10]** Specifies the vertex element type used for mesh vertex colors if present (defaults to bgra).
+* **-vertexcolortype [ bgra | rgba | float4 | float16_4 | rgba_10 | r11g11b10 ]** Specifies the vertex element type used for mesh vertex colors if present (defaults to bgra).
 
 * **-force32bitindices[+|-]** Forces index buffers to always use 32-bit indices, even if the vertex 
 count is less than 65,535 (defaults false). 
