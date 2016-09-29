@@ -49,7 +49,9 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -useexistingbundle+
 > -compressvertexdata+
 > -compressednormaltype float16_4
+> -texturebgra+
 > -fileformat xatg
+> -featurelevel 9.3
 
 * **-windowsd3d9** Sets a group of options for a Windows Direct3D 9 target. This macro option is equivalent to the following options:
 > -endian intel
@@ -57,7 +59,9 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -useexistingbundle-
 > -compressvertexdata-
 > -compressednormaltype float16_4
+> -texturebgra-
 > -fileformat sdkmesh
+> -featurelevel 9.3
 
 * **-windowsd3d10** Sets a group of options for a Windows Direct3D 10 target. This macro option is equivalent to the following options:
 > -endian intel
@@ -65,7 +69,9 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -useexistingbundle-
 > -compressvertexdata-
 > -compressednormaltype float16_4
+> -texturebgra-
 > -fileformat sdkmesh
+> -featurelevel 10.0
  
 * **-windowsd3d11** Sets a group of options for a Windows Direct3D 11 target. This macro option is equivalent to the following options:
 > -endian intel
@@ -73,7 +79,19 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -useexistingbundle-
 > -compressvertexdata-
 > -compressednormaltype float16_4
+> -texturebgra+
 > -fileformat sdkmesh
+> -featurelevel 11.0
+
+* **-xboxone** Sets a group of options for a Xbox One target. This macro option is equivalent to the following options:
+> -endian intel
+> -bundletextures-
+> -useexistingbundle-
+> -compressvertexdata+
+> -compressednormaltype float16_4
+> -texturebgra+
+> -fileformat sdkmesh
+> -featurelevel 11.1
 
 * **-collisionmesh** Sets a group of content filtering options to export collision meshes. Collision meshes consist of a 32-bit index buffer and vertex positions only. This macro option is equivalent to the following options:
 > -exportanimations-
