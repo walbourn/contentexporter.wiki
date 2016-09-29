@@ -4,7 +4,7 @@
 
 * **-endian [ ppc | intel ]** Specifies data endianness for vertex buffer and index buffer data (defaults to little-endian). PPC (big-endian) is used by Xbox 360, and Intel (little-endian) is used by Windows PCs & Xbox One.
 
-* **-featurelevel [9.1 | 9.2 | 9.3 | 10.0 | 10.1 | 11.0 | 11.1 | 12.0 | 12.1]** Specifies the target Direct3D hardware feature level which is used to trigger warnings related to vertex buffer size, index buffer size, and texture size. Defaults to 9.3.
+* **-featurelevel [9.1 | 9.2 | 9.3 | 10.0 | 10.1 | 11.0 | 11.1 | 12.0 | 12.1]** Specifies the target Direct3D hardware feature level which is used to trigger warnings related to vertex buffer size, index buffer size, and texture size. Defaults to 11.0.
 
 # Scene Options
 * **-exporthiddenobjects[+|-]** Exports all objects in the scene that are marked as hidden (defaults true).
@@ -32,11 +32,15 @@
 
 * **-exportbinormals[+|-]** Exports binormal vectors for each mesh vertex (defaults true). If computevertextangents or exportnormals are FALSE, this option has no effect.  
 
-* **-compressednormaltype [ float3 | ubyte4n | short4n | float16_4 ]** Specifies the compressed vertex element type used for mesh vertex normals, binormals, and tangents (defaults to float16_4).
+* **-compressednormaltype [ float3 | ubyte4n | short4n | float16_4 | r11g11b10]** Specifies the compressed vertex element type used for mesh vertex normals, binormals, and tangents (defaults to float16_4).
+
+> Note that use of ``ubyte4n`` or ``r11g11b10`` requires a scale and bias (``*2 - 1``) in the vertex shader for the normal, tangent, and/or binormal.
 
 * **-exportnormals[+|-]** Exports normal vectors for each mesh vertex (defaults true).
 
 * **-exportcolors[+|-]** Export vertex colors (if present) (defaults true).
+
+* **-vertexcolortype [ bgra | rgba | float4 | float16_4 | rgba_10 | r11g11b10]** Specifies the vertex element type used for mesh vertex colors if present (defaults to bgra).
 
 * **-force32bitindices[+|-]** Forces index buffers to always use 32-bit indices, even if the vertex 
 count is less than 65,535 (defaults false). 
