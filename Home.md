@@ -68,7 +68,7 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -bundletextures-
 > -useexistingbundle-
 > -compressvertexdata-
-> -compressednormaltype float16_4
+> -compressednormaltype rgba_10
 > -texturebgra-
 > -fileformat sdkmesh
 > -featurelevel 10.0
@@ -78,7 +78,7 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -bundletextures-
 > -useexistingbundle-
 > -compressvertexdata-
-> -compressednormaltype float16_4
+> -compressednormaltype rgba_10
 > -texturebgra+
 > -fileformat sdkmesh
 > -featurelevel 11.0
@@ -88,7 +88,7 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 > -bundletextures-
 > -useexistingbundle-
 > -compressvertexdata+
-> -compressednormaltype float16_4
+> -compressednormaltype rgba_s10
 > -texturebgra+
 > -fileformat sdkmesh
 > -featurelevel 11.1
