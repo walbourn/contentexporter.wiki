@@ -103,6 +103,8 @@ count is less than 65,535 (defaults false).
 
 * **-texturebgra[+|-]** When converting textures and not using compression, controls use of BGRA vs. RGBA formats (defaults to RGBA).
 
+* **-ignoresrgb[+|-]** Indicates if any sRGB metadata in the source texture (``png``, ``jpg``, etc.) should be ignored(defaults true).
+
 * **-generatetexturemips[+|-]** When converting textures generate mipmaps (defaults true).
   
 * **-forcetextureoverwrite[+|-]** Overwrites textures in the output path with freshly converted textures (defaults true).
