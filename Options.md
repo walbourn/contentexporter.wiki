@@ -74,11 +74,11 @@ count is less than 65,535 (defaults false).
 
 * **-optimizemeshes[+|-]** Performs vertex cache optimization on meshes which reorders the index buffer for the pre-transform vertex cache, and reorders the vertex buffer for the post-transform vertex cache (defaults to false).
 
-* **-optimization [ tvc | lru ]** Selects the Hoppe transparent-vertex-cache optimization (TVC) algorithm vs. the Forsyth linear-speed optimization (LRU) for optimizemeshes (defaults to lru).
+* **-optimization [ tvc | lru ]** Selects the Hoppe transparent-vertex-cache optimization (TVC) algorithm vs. the Forsyth linear-speed optimization (LRU) algorithm for optimizemeshes (defaults to lru).
 
-* **-vcache [0-64]** Sets the vertex cache size for optimizemeshes when using the Hoppe algorithm. Default is 12 which is considered device independent. If set to 0, performs a strip order optimization without simulating the vertex cache.
+* **-vcache [0-64]** Sets the vertex cache size for optimizemeshes when using the Hoppe TVC algorithm. Default is 12 which is considered device independent. If set to 0, performs a strip order optimization without simulating the vertex cache.
 
-* **-restart [0-64]** Sets the restart length for optimizemeshes when using the Hoppe algorithm. Default is 7 which is considered device independent.
+* **-restart [0-64]** Sets the restart length for optimizemeshes when using the Hoppe TVC algorithm. Default is 7 which is considered device independent.
 
 * **-cleanmeshes[+|-]** Cleans up the mesh (defaults to true if using optimizemeshes, otherwise false).
 
