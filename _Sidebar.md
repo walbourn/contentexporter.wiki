@@ -4,8 +4,8 @@
 * Windows Vista Service Pack 2 with KB971644
 
 # For Development
+* Visual Studio 2017
 * Visual Studio 2015
-* Visual Studio 2013
 
 # Related Projects
 
