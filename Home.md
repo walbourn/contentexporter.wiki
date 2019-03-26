@@ -2,7 +2,7 @@ http://go.microsoft.com/fwlink/?LinkId=226208
 
 The **Samples Content Exporter** was shipped as a sample in the legacy DirectX SDK. It makes use of the [Autodesk FBX SDK](http://autodesk.com/fbx) to import an FBX file and then export the data as an ``.SDKMESH``. The ``.SDKMESH`` format is a runtime geometry format supported by the [DirectX Tool Kit](http://go.microsoft.com/fwlink/?LinkId=248929) and [DXUT](http://go.microsoft.com/fwlink/?LinkId=320437), and is used in the Windows 8 Store app sample [Marble Maze](https://code.msdn.microsoft.com/windowsapps/DirectX-Marble-Maze-Game-e4806345/).
 
-See [Samples Content Exporter (May 2015)](http://blogs.msdn.com/b/chuckw/archive/2015/05/06/samples-content-exporter.aspx), [Samples Content Exporter Update (April 2012)](http://blogs.msdn.com/b/chuckw/archive/2012/04/25/samples-content-exporter-update.aspx), and [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981).
+See [Samples Content Exporter (May 2015)](https://walbourn.github.io/samples-content-exporter/), [Samples Content Exporter Update (April 2012)](https://walbourn.github.io/samples-content-exporter-update/), and [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981).
 
 **Disclaimer:** ``.SDKMESH`` is a long-time samples runtime geometry format for Microsoft since the retiring of the legacy ``.X`` file format. It has a number of limitations, and we don't recommend using it as a your production solution for meshes. It is, however, very useful for samples and itself serves as an example of such file containers. The documentation on the format can be found [[here|SDKMESH]]
 
@@ -217,6 +217,6 @@ Light ranges are a bit less straightforward, since DCC packages like Maya have n
 
 # Notable Changes
 
-* This version no longer makes use of D3DX9 DLL or any component of the [legacy DirectX SDK](https://msdn.microsoft.com/en-us/library/windows/desktop/ee663275.aspx). It requires the Windows 8.0 SDK or later instead.
+* This version no longer makes use of D3DX9 DLL or any component of the [legacy DirectX SDK](https://docs.microsoft.com/en-us/windows/desktop/directx-sdk--august-2009-). It requires the Windows 8.0 SDK or later instead.
 * It no longer supports compressing normals to the "dec3n" format as there is no DXGI equivalent to that Direct3D 9 format.
 * This version supports new features such as vertex cache optimization
