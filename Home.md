@@ -2,6 +2,8 @@ http://go.microsoft.com/fwlink/?LinkId=226208
 
 [![contentexporter.exe](https://img.shields.io/github/downloads/walbourn/contentexporter/latest/contentexporter.exe?style=for-the-badge)](https://github.com/walbourn/contentexporter/releases/latest/download/contentexporter.exe)
 
+![GitHub Release Date](https://img.shields.io/github/release-date/walbourn/contentexporter?style=for-the-badge)
+
 The **Samples Content Exporter** was shipped as a sample in the legacy DirectX SDK. It makes use of the [Autodesk FBX SDK](http://autodesk.com/fbx) to import an FBX file and then export the data as an ``.SDKMESH``. The ``.SDKMESH`` format is a runtime geometry format supported by the [DirectX Tool Kit](http://go.microsoft.com/fwlink/?LinkId=248929) and [DXUT](http://go.microsoft.com/fwlink/?LinkId=320437), and is used in the Windows 8 Store app sample [Marble Maze](https://code.msdn.microsoft.com/windowsapps/DirectX-Marble-Maze-Game-e4806345/).
 
 See [Samples Content Exporter (May 2015)](https://walbourn.github.io/samples-content-exporter/), [Samples Content Exporter Update (April 2012)](https://walbourn.github.io/samples-content-exporter-update/), and [DirectXMesh](http://go.microsoft.com/fwlink/?LinkID=324981).
