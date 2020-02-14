@@ -1,7 +1,6 @@
 # For Use
 * Windows desktop apps
 * Windows 7
-* Windows Vista Service Pack 2 with KB971644
 
 # For Development
 * Visual Studio 2019
