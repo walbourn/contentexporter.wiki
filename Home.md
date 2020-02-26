@@ -1,3 +1,5 @@
+![DirectX Logo](https://github.com/walbourn/contentexporter/wiki/Dx_logo.GIF)
+
 http://go.microsoft.com/fwlink/?LinkId=226208
 
 [![contentexporter.exe](https://img.shields.io/github/downloads/walbourn/contentexporter/latest/contentexporter.exe?style=for-the-badge)](https://github.com/walbourn/contentexporter/releases/latest/download/contentexporter.exe)
