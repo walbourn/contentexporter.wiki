@@ -27,7 +27,7 @@ The exporter was originally designed as an internal support tool for samples dev
 
 # Building
 
-Remember to set the ``FBX_SDK`` environment variable to the location of the Autodesk FBX SDK installed on your system (such as ``C:\Program Files\Autodesk\FBX\FbxSdk\2019.2``) before launching Visual Studio. You are free to use either the DLL or static library version of the Autodesk FBX SDK, but would recommend using the DLL version which keeps the content exporter tool itself to around 1 MB instead of being nearly 7 MB.
+Remember to set the ``FBX_SDK`` environment variable to the location of the Autodesk FBX SDK installed on your system (such as ``C:\Program Files\Autodesk\FBX\FBX SDK\2020.0.1``) before launching Visual Studio. You are free to use either the DLL or static library version of the Autodesk FBX SDK, but would recommend using the DLL version which keeps the content exporter tool itself to around 1 MB instead of being nearly 7 MB.
 
 # Example Usage
 
