@@ -20,4 +20,4 @@
 
 [DirectXTKModelViewer](https://github.com/walbourn/directxtkmodelviewer)
 
-[DxCapsViewer](https://walbourn.github.io/directx-caps-viewer-update/)
+[DxCapsViewer](https://github.com/microsoft/DxCapsViewer)
