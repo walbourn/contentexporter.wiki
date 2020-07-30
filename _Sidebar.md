@@ -18,6 +18,8 @@
 
 [UVAtlas](https://github.com/Microsoft/UVAtlas)
 
-[DirectXTKModelViewer](https://github.com/walbourn/directxtkmodelviewer)
+[DirectXTKModelViewer for DirectX 11](https://github.com/walbourn/directxtkmodelviewer)
+
+[DirectXTKModelViewer for DirectX 12](https://github.com/walbourn/directxtk12modelviewer)
 
 [DxCapsViewer](https://github.com/microsoft/DxCapsViewer)
