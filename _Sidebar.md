@@ -19,3 +19,5 @@
 [UVAtlas](https://github.com/Microsoft/UVAtlas)
 
 [DirectXTKModelViewer](https://github.com/walbourn/directxtkmodelviewer)
+
+[DxCapsViewer](https://walbourn.github.io/directx-caps-viewer-update/)
