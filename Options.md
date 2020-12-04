@@ -91,6 +91,10 @@ count is less than 65,535 (defaults false).
 
 * **-uvatlastexturesize [ 64 - 4096 ]** Specifies the square texture size when generating the UV atlas (defaults to 1024). This parameter is used with the gutter size to control atlas creation.  
 
+* **-uvatlaslfs[+|-]** Enables the "limit face stretch" artist control option for isochart (defaults to false).
+
+* **-uvatlaslms[+|-]** Enables the "limit merge stretch" artist control option for isochart (defaults to false).
+
 # Subdivision Surfaces Options
 * **-convertmeshtosubd[+|-]** Treats all polygon meshes with the "smooth mesh" attribute as Catmull-Clark subdivision surfaces (defaults to false). This option converts the meshes into mixed triangle and quad surfaces, processes the surfaces through an adjacency computation algorithm, and the output data is provided in a special mesh layout designed for the [SubD11 sample](https://code.msdn.microsoft.com/Direct3D-Tessellation-70afba2c).
 
