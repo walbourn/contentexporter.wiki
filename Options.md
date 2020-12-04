@@ -96,7 +96,7 @@ count is less than 65,535 (defaults false).
 * **-uvatlaslms[+|-]** Enables the "limit merge stretch" artist control option for isochart (defaults to false).
 
 # Subdivision Surfaces Options
-* **-convertmeshtosubd[+|-]** Treats all polygon meshes with the "smooth mesh" attribute as Catmull-Clark subdivision surfaces (defaults to false). This option converts the meshes into mixed triangle and quad surfaces, processes the surfaces through an adjacency computation algorithm, and the output data is provided in a special mesh layout designed for the [SubD11 sample](https://code.msdn.microsoft.com/Direct3D-Tessellation-70afba2c).
+* **-convertmeshtosubd[+|-]** Treats all polygon meshes with the "smooth mesh" attribute as Catmull-Clark subdivision surfaces (defaults to false). This option converts the meshes into mixed triangle and quad surfaces, processes the surfaces through an adjacency computation algorithm, and the output data is provided in a special mesh layout designed for the [SubD11 sample](https://github.com/walbourn/directx-sdk-samples/tree/master/SubD11).
 
 # Materials Options
 * **-exportmaterials[+|-]** Exports all materials found in the scene (defaults true). Uses the [DirectXTex](http://go.microsoft.com/fwlink/?LinkId=248926) library for any texture processing. 
