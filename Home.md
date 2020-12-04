@@ -47,6 +47,7 @@ This will load the ``test.fbx`` file and then create a ``test.sdkmesh`` output f
 
 * **-xatg** Uses the XATG file format, equivalent to ``-fileformat xatg``.  
 * **-sdkmesh** Uses the SDKMESH file format, equivalent to ``-fileformat sdkmesh``.  
+* **-sdkmesh2** Uses the SDKMESH v2 file format (supports PBR materials), equivalent to ``-fileformat sdkmesh2``.  
 
 * **-xbox360** Sets a group of options for an Xbox 360 target. This macro option is equivalent to the following options:
 > -endian ppc
