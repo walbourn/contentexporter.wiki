@@ -1,6 +1,6 @@
 # Target Platform Options
 
-* **-fileformat [ xatg | sdkmesh ]** Specifies the output file format (defaults to SDKMESH). XATG is used by Xbox 360 samples, and SDKMESH is used by [DXUT11](http://go.microsoft.com/fwlink/?LinkId=320437) and DirectX Tool Kit for [DX11](http://go.microsoft.com/fwlink/?LinkId=248929) / [DX12](http://go.microsoft.com/fwlink/?LinkID=615561)
+* **-fileformat [ xatg | sdkmesh |sdkmesh2 ]** Specifies the output file format (defaults to SDKMESH). XATG is used by Xbox 360 samples, and SDKMESH is used by [DXUT11](http://go.microsoft.com/fwlink/?LinkId=320437) and DirectX Tool Kit for [DX11](http://go.microsoft.com/fwlink/?LinkId=248929) / [DX12](http://go.microsoft.com/fwlink/?LinkID=615561)
 
 * **-endian [ ppc | intel ]** Specifies data endianness for vertex buffer and index buffer data (defaults to little-endian). PPC (big-endian) is used by Xbox 360, and Intel (little-endian) is used by Windows PCs & Xbox One.
 
