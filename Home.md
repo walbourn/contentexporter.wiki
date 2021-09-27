@@ -227,3 +227,8 @@ Light ranges are a bit less straightforward, since DCC packages like Maya have n
 * This version no longer makes use of D3DX9 DLL or any component of the [legacy DirectX SDK](https://docs.microsoft.com/en-us/windows/desktop/directx-sdk--august-2009-). It requires the Windows 8.0 SDK or later instead.
 * It no longer supports compressing normals to the "dec3n" format as there is no DXGI equivalent to that Direct3D 9 format.
 * This version supports new features such as vertex cache optimization
+
+# Credits
+The *DirectX SDK Samples Content Exporter* is the work of Matt Lee with contributions from Chuck Walbourn.
+
+Thanks to Shanon Drone for the SDKMESH file format.
