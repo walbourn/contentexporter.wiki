@@ -27,11 +27,11 @@ The exporter was originally designed as an internal support tool for samples dev
 
 # Building
 
-Remember to set the ``FBX_SDK`` environment variable to the location of the Autodesk FBX SDK installed on your system (such as ``C:\Program Files\Autodesk\FBX\FBX SDK\2020.0.1``) before launching Visual Studio. 
+Remember to set the ``FBX_SDK`` environment variable to the location of the Autodesk FBX SDK installed on your system (such as ``C:\Program Files\Autodesk\FBX\FBX SDK\2020.2.1``) before launching Visual Studio. 
 
 # Example Usage
 
-Open a [Command Prompt](http://windows.microsoft.com/en-us/windows/command-prompt-faq), and change to the directory containing ``ContentExporter.exe`` (i.e. ``...\ContentExporter\ImportFBX\Release_2013`` if you use VS 2013 to build it).
+Open a [Command Prompt](http://windows.microsoft.com/en-us/windows/command-prompt-faq), and change to the directory containing ``ContentExporter.exe`` (i.e. ``...\ContentExporter\ImportFBX\Release_2019`` if you use VS 2019 to build it).
 
     contentexporter <path-to-your-scene-files>\test.fbx
 
