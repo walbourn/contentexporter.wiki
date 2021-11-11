@@ -4,7 +4,7 @@
 
 * **-endian [ ppc | intel ]** Specifies data endianness for vertex buffer and index buffer data (defaults to little-endian). PPC (big-endian) is used by Xbox 360, and Intel (little-endian) is used by Windows PCs & Xbox One.
 
-* **-featurelevel [9.1 | 9.2 | 9.3 | 10.0 | 10.1 | 11.0 | 11.1 | 12.0 | 12.1]** Specifies the target Direct3D hardware feature level which is used to trigger warnings related to vertex buffer size, index buffer size, and texture size. Defaults to 11.0.
+* **-featurelevel [9.1 | 9.2 | 9.3 | 10.0 | 10.1 | 11.0 | 11.1 | 12.0 | 12.1 | 12.2]** Specifies the target Direct3D hardware feature level which is used to trigger warnings related to vertex buffer size, index buffer size, and texture size. Defaults to 11.0.
 
 # Scene Options
 * **-exporthiddenobjects[+|-]** Exports all objects in the scene that are marked as hidden (defaults true).
